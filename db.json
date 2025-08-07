@@ -1,0 +1,44 @@
+{
+    "products": [
+    {
+      "ProductID": "P1",
+      "ProductType": "Snack",
+      "FatContent": "Low Fat",
+      "MRP": 50,
+      "OutletType": "Supermarket",
+      "LocationType": "Urban"
+    },
+    {
+      "ProductID": "P2",
+      "ProductType": "Beverage",
+      "FatContent": "Regular",
+      "MRP": 30,
+      "OutletType": "Grocery Store",
+      "LocationType": "Rural"
+    },
+    {
+      "ProductID": "P3",
+      "ProductType": "Dairy",
+      "FatContent": "High Fat",
+      "MRP": 80,
+      "OutletType": "Supermarket",
+      "LocationType": "Urban"
+    },
+    {
+      "ProductID": "P4",
+      "ProductType": "Snack",
+      "FatContent": "Regular",
+      "MRP": 60,
+      "OutletType": "Grocery Store",
+      "LocationType": "Rural"
+    },
+    {
+      "ProductID": "P5",
+      "ProductType": "Beverage",
+      "FatContent": "Low Fat",
+      "MRP": 45,
+      "OutletType": "Supermarket",
+      "LocationType": "Urban"
+    }
+    ]
+}
